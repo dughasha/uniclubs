@@ -1,0 +1,102 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Clubs</title>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Iliaunilogo.png?utm_source=ka.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" alt="University seal">[Ilia State University(unique to uni)] Clubs</a>
+<nav aria-label="Main">
+<a href="#clubs">Clubs</a>
+<a href="#events">Events</a>
+<a href="#news">News</a>
+<a class="btn" href="#register">Sign in</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="wrap hero">
+<p class="kicker">Student life, all in one place</p>
+<h1>Find your people. Join a club this week.</h1>
+<p class="lead">Search every student club on campus, register in a minute, and keep up with events and announcements as they happen.</p>
+<form class="search" role="search" onsubmit="return false">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A4A5E" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+<label for="q" style="position:absolute;left:-9999px">Search clubs</label>
+<input id="q" type="search" placeholder="Search by club name, interest or keyword">
+<button class="btn" type="submit">Search clubs</button>
+</form>
+<div class="chips">
+<span>Browse:</span>
+<button class="chip" type="button">Arts</button>
+<button class="chip" type="button">Academic</button>
+<button class="chip" type="button">Sports</button>
+<button class="chip" type="button">Culture</button>
+<button class="chip" type="button">Service</button>
+<button class="chip" type="button">Tech</button>
+</div>
+</section>
+
+<section class="clubs" id="clubs">
+<div class="wrap section">
+<div class="head"><h2>Featured clubs</h2><a href="#clubs">View all clubs →</a></div>
+<div class="grid">
+<article class="card"><span class="tag t1">Tech</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+<article class="card"><span class="tag t2">Arts</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+<article class="card"><span class="tag t3">Academic</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+<article class="card"><span class="tag t1">Sports</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+<article class="card"><span class="tag t2">Service</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+<article class="card"><span class="tag t3">Culture</span><h3>[Club name]</h3><p>[One-line description of what the club does and who it is for.]</p><p class="meta">Meets [day, time] · [location]</p><button class="btn" type="button">Register</button></article>
+</div>
+</div>
+</section>
+
+<section class="wrap section" id="register">
+<h2>Register in three steps</h2>
+<ol class="steps">
+<li class="card"><span class="num">1</span><h3>Find a club</h3><p>Search by name or interest, or browse by category.</p></li>
+<li class="card"><span class="num">2</span><h3>Sign in and register</h3><p>Use your student account. Your details are pre-filled.</p></li>
+<li class="card"><span class="num">3</span><h3>Show up</h3><p>Get meeting times and updates from the club in your feed.</p></li>
+</ol>
+</section>
+
+<section class="feed">
+<div class="wrap cols">
+<div class="col" id="events">
+<div class="head"><h2>Upcoming events</h2><a href="#events">See calendar →</a></div>
+<article class="item"><div class="date">[Date]</div><div><h3>[Event name]</h3><p>[Hosting club] · [time] · [location]</p></div></article>
+<article class="item"><div class="date">[Date]</div><div><h3>[Event name]</h3><p>[Hosting club] · [time] · [location]</p></div></article>
+<article class="item"><div class="date">[Date]</div><div><h3>[Event name]</h3><p>[Hosting club] · [time] · [location]</p></div></article>
+</div>
+<div class="col" id="news">
+<div class="head"><h2>News &amp; announcements</h2><a href="#news">All news →</a></div>
+<article class="item news"><span class="label">Announcement · [Date]</span><h3>[Headline from student affairs]</h3><p>[Short summary of the announcement.]</p></article>
+<article class="item news"><span class="label">Club news · [Date]</span><h3>[Headline from a club]</h3><p>[Short summary of the story.]</p></article>
+<article class="item news"><span class="label">Deadline · [Date]</span><h3>[Funding or registration deadline]</h3><p>[Short summary and who it applies to.]</p></article>
+</div>
+</div>
+</section>
+
+<section class="wrap cta-wrap">
+<div class="cta">
+<div><h2>Run a club of your own?</h2><p>List your club, post events, and reach new members through the same feed.</p></div>
+<a class="btn white" href="#register">Add your club</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>[Ilia State University(unique to uni)] · Office of Student Life</span>
+<span class="links"><a href="#top">Contact</a><a href="#top">Accessibility</a><a href="#top">Privacy</a></span>
+</div>
+</footer>
+
+</body>
+</html>
